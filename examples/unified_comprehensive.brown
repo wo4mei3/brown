@@ -1,0 +1,23 @@
+// Comprehensive test of unified type syntax
+fn main() {
+    // Basic types with new unified syntax
+    let num: i32 = 42;
+    let pi: f64 = 3.14;
+    
+    // Pointers - prefix notation (same as before)
+    let ptr: *i32 = malloc(i32);
+    let dptr: **i32 = malloc(*i32);
+    free(dptr);
+    free(ptr);
+    
+    // Arrays - new prefix notation
+    let arr: [5]i32 = [1, 2, 3, 4, 5];
+    let matrix: [3][4]i32 = [0, 0, 0, 0];
+    
+    // Pointer to array - prefix notation
+    let parr: *[5]i32 = malloc([5]i32);
+    free(parr);
+    
+    // Array of pointers - prefix notation
+    let aptr: [4]*i32 = [0, 0, 0, 0];
+}

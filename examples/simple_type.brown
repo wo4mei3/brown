@@ -1,0 +1,17 @@
+fn main() -> void {
+    // Simple types
+    let x: i32 = 10;
+    let y: f64 = 3.14;
+    let flag: bool = true;
+    
+    // Pointer types
+    let ptr_int: *i32 = malloc(i32);
+    let ptr_ptr: **i32 = malloc(i32);
+    
+    // Array-like declarations (conceptual)
+    let arr: i32 = 5;
+    
+    // Clean up
+    free(ptr_int);
+    free(ptr_ptr);
+}

@@ -1,0 +1,36 @@
+// Advanced test with struct and for loop
+// struct Point {
+//     x: i32,
+//     y: i32,
+// }
+
+fn factorial(n: i32) -> i32 {
+    if n <= 1 {
+        return 1;
+    }
+    return n * factorial(n - 1);
+}
+
+fn main() -> void {
+    // Test variables and arithmetic
+    let a: i32 = 10;
+    let b: i32 = 20;
+    let sum: i32 = a + b;
+    
+    // Test function call
+    let fact5: i32 = factorial(5);
+    
+    // Test conditionals
+    if fact5 > 100 {
+        let large: i32 = fact5;
+    } else {
+        let small: i32 = fact5;
+    }
+    
+    // Test while loop
+    let mut x: i32 = 0;
+    while x < 5 {
+        x = x + 1;
+    }
+}
+

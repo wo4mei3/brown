@@ -1,0 +1,22 @@
+// Test explicit type declarations
+fn main() -> void {
+    // Integer pointer
+    let ptr_int: *i32 = malloc(i32);
+    
+    // Float pointer  
+    let ptr_float: *f64 = malloc(f64);
+    
+    // Pointer to pointer
+    let ptr_ptr: **i32 = malloc(i32);
+    
+    // Simple types
+    let x: i32 = 10;
+    let y: f64 = 3.14;
+    let flag: bool = true;
+    let char_val: char = 'A';
+    
+    // Clean up
+    free(ptr_int);
+    free(ptr_float);
+    free(ptr_ptr);
+}

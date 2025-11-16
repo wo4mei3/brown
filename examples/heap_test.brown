@@ -1,0 +1,13 @@
+// Heap memory allocation test
+fn main() -> void {
+    // Allocate integer on heap
+    let ptr_x = malloc(i32);
+    let ptr_f = malloc(f64);
+    let ptr_y = malloc(i32);
+    
+    // Free memory
+    free(ptr_x);
+    free(ptr_f);
+    free(ptr_y);
+}
+

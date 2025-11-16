@@ -1,0 +1,16 @@
+   0.042255828s  INFO cargo::core::compiler::fingerprint: stale: changed "/home/wo4mei3/brown/src/codegen.rs"
+   0.042286156s  INFO cargo::core::compiler::fingerprint:           (vs) "/home/wo4mei3/brown/target/debug/.fingerprint/brown-840ac54890225e8b/dep-lib-brown"
+   0.042289076s  INFO cargo::core::compiler::fingerprint:                FileTime { seconds: 1763284317, nanos: 961116453 } < FileTime { seconds: 1763284542, nanos: 417111474 }
+   0.042328741s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for brown v0.1.0 (/home/wo4mei3/brown)/Check { test: false }/TargetInner { ..: lib_target("brown", ["lib"], "/home/wo4mei3/brown/src/lib.rs", Edition2021) }
+   0.042338649s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/home/wo4mei3/brown/target/debug/.fingerprint/brown-840ac54890225e8b/dep-lib-brown", reference_mtime: FileTime { seconds: 1763284317, nanos: 961116453 }, stale: "/home/wo4mei3/brown/src/codegen.rs", stale_mtime: FileTime { seconds: 1763284542, nanos: 417111474 } }))
+   0.042454885s  INFO cargo::core::compiler::fingerprint: stale: changed "/home/wo4mei3/brown/src/codegen.rs"
+   0.042457655s  INFO cargo::core::compiler::fingerprint:           (vs) "/home/wo4mei3/brown/target/debug/.fingerprint/brown-df7ee7cbb67f897a/dep-test-lib-brown"
+   0.042459438s  INFO cargo::core::compiler::fingerprint:                FileTime { seconds: 1763284317, nanos: 961116453 } < FileTime { seconds: 1763284542, nanos: 417111474 }
+   0.042473111s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for brown v0.1.0 (/home/wo4mei3/brown)/Check { test: true }/TargetInner { ..: lib_target("brown", ["lib"], "/home/wo4mei3/brown/src/lib.rs", Edition2021) }
+   0.042477045s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/home/wo4mei3/brown/target/debug/.fingerprint/brown-df7ee7cbb67f897a/dep-test-lib-brown", reference_mtime: FileTime { seconds: 1763284317, nanos: 961116453 }, stale: "/home/wo4mei3/brown/src/codegen.rs", stale_mtime: FileTime { seconds: 1763284542, nanos: 417111474 } }))
+   0.042529631s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for brown v0.1.0 (/home/wo4mei3/brown)/Check { test: false }/TargetInner { name: "brown", doc: true, ..: with_path("/home/wo4mei3/brown/src/main.rs", Edition2021) }
+   0.042533072s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "brown" })
+   0.042606597s  INFO cargo::core::compiler::fingerprint: fingerprint dirty for brown v0.1.0 (/home/wo4mei3/brown)/Check { test: true }/TargetInner { name: "brown", doc: true, ..: with_path("/home/wo4mei3/brown/src/main.rs", Edition2021) }
+   0.042611104s  INFO cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { name: "brown" })
+    Checking brown v0.1.0 (/home/wo4mei3/brown)
+    Finished dev [unoptimized + debuginfo] target(s) in 0.13s

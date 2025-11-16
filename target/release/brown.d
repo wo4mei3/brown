@@ -1,0 +1,1 @@
+/home/wo4mei3/brown/target/release/brown: /home/wo4mei3/brown/src/ast.rs /home/wo4mei3/brown/src/codegen.rs /home/wo4mei3/brown/src/lexer.rs /home/wo4mei3/brown/src/lib.rs /home/wo4mei3/brown/src/main.rs /home/wo4mei3/brown/src/parser.rs /home/wo4mei3/brown/src/semantic.rs /home/wo4mei3/brown/src/tokens.rs

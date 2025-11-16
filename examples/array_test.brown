@@ -1,0 +1,15 @@
+// Array declarations and usage test
+fn main() -> void {
+    // Array with explicit size
+    let arr: i32[5] = [1, 2, 3, 4, 5];
+    
+    // Array of floats
+    let flarr: f64[3] = [1.1, 2.2, 3.3];
+    
+    // Accessing array elements
+    let first = arr[0];
+    let second = arr[1];
+    
+    // Array on heap
+    let arr_ptr = malloc(i32);
+}

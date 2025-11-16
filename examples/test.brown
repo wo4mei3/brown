@@ -1,0 +1,20 @@
+// Simple test program
+fn add(x: i32, y: i32) -> i32 {
+    return x + y;
+}
+
+fn main() -> void {
+    let mut result: i32;
+    result = add(5, 3);
+    let x: i32 = 10;
+    let y: i32 = 20;
+    
+    if x < y {
+        let sum: i32 = x + y;
+    }
+    
+    let i: i32 = 0;
+    while i < 5 {
+        i = i + 1;
+    }
+}

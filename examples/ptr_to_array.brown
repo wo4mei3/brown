@@ -1,0 +1,5 @@
+// Test pointer to array
+fn main() {
+    let ptr_arr: *[3]i32 = malloc([3]i32);
+    free(ptr_arr);
+}

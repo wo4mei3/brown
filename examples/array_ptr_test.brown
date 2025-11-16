@@ -1,0 +1,26 @@
+// Pointer to array test
+fn main() -> void {
+    // Stack-allocated array
+    let arr: i32[5] = [10, 20, 30, 40, 50];
+    
+    // Regular pointer
+    let ptr: *i32 = malloc(i32);
+    
+    // Pointer to pointer
+    let ptr_ptr: **i32 = malloc(i32);
+    
+    // Triple pointer
+    let ptr_ptr_ptr: ***i32 = malloc(i32);
+    
+    // Array of pointers (conceptual in current implementation)
+    let arr2: f64[3] = [1.5, 2.5, 3.5];
+    
+    // Accessing array elements
+    let first: i32 = arr[0];
+    let second: i32 = arr[1];
+    
+    // Clean up
+    free(ptr);
+    free(ptr_ptr);
+    free(ptr_ptr_ptr);
+}

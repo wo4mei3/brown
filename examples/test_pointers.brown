@@ -1,0 +1,4 @@
+fn main() {
+    let d: **i32 = malloc(*i32);
+    let s: *i32 = malloc(i32);
+}

@@ -1,0 +1,14 @@
+[package]
+name = "brown"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "brown"
+path = "src/main.rs"
+
+[lib]
+name = "brown"
+path = "src/lib.rs"
+
+[dependencies]
